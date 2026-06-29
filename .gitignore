@@ -1,0 +1,42 @@
+# Python/cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+/.venv/
+/venv/
+/env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large/generated RL artifacts
+models/
+logs/
+videos/
+*.zip
+*.pt
+*.pth
+*.pkl
+events.out.tfevents.*
+
+# Generated project artifacts that should not be versioned
+/models/
+/videos/
+/sonuclar/loglar/tensorboard/
+/**/*.zip
+/**/__pycache__/
+/rapor/*.pdf
+/sunum/*.pdf
+
+# Optional generated result archives
+*.mp4
+*.avi
+*.mov

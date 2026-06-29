@@ -1,0 +1,4 @@
+﻿algorithm,seed_count,mean_reward,std_reward,mean_episode_length,success_rate,best_reward,worst_reward
+ppo,4,521.2763,304.51623266206474,1000.0,0.325,931.7,-15.32
+random,5,-32.0191674360606,5.637511723103839,1000.0,0.0,-11.392405063290989,-53.64238410596074
+
